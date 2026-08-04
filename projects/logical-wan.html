@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Logical WAN Interface Assignment — Omprakash Nayak at Aryaka Networks" />
+  <title>Logical WAN Interface Assignment | Omprakash Nayak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body class="project-doc">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html">ON</a>
+      <nav class="site-nav">
+        <a href="../index.html#experience">← Aryaka work</a>
+        <a class="nav-cta" href="../Omprakash-Nayak-Resume.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="wrap">
+      <p class="kicker">Aryaka · ANAP platform</p>
+      <h1 class="project-title">Logical WAN Interface Assignment</h1>
+      <p class="meta-line">Software Engineer · C/C++ · NIC management · IPsec · Multi-ISP failover</p>
+
+      <section class="project-section">
+        <h2>Problem</h2>
+        <p>Physical WAN NICs alone are too rigid for multi-ISP sites. Customers need logical WAN ports that can map dynamically to physical links, support extra WAN paths (tertiary/quaternary), and fail over IPsec tunnels without long outages.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>How it works</h2>
+        <ul class="plain-list">
+          <li>A logical WAN layer sits above physical NICs: each logical interface (e.g. primary/secondary/additional WAN) can be mapped to a real Ethernet device.</li>
+          <li>Configuration and bootstrap paths bring interfaces up, apply addressing, and wire iptables/routing as the mapping changes.</li>
+          <li>IPsec tunnels bind to the active logical WAN path; when a link fails, automated failover moves tunnels to a healthy path.</li>
+          <li>Dynamic port/path changes are handled so sites with multiple ISPs stay connected with lower disruption and latency impact.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>What I built / owned</h2>
+        <ul class="plain-list">
+          <li>Designed and implemented the C/C++ logical-to-physical WAN mapping layer with NIC management.</li>
+          <li>Added support for tertiary and quaternary WAN connectivity beyond the classic dual-WAN model.</li>
+          <li>Integrated dynamic iptables and bootstrap configuration handling for tunnel stability and multi-ISP failover.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <p>Sites gain flexible multi-ISP WAN topologies with automated IPsec failover, improving resilience and reducing manual reconfiguration when links or ports change.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>Tech</h2>
+        <p class="tech-line">C/C++ · Linux netlink / interfaces · IPsec / StrongSwan · iptables · ANAP control plane</p>
+      </section>
+
+      <div class="btn-row">
+        <a class="btn btn-dark" href="../index.html#experience">Back to experience</a>
+        <a class="btn btn-line" href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

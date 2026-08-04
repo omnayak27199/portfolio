@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Fast Path Framework — Omprakash Nayak at Aryaka Networks" />
+  <title>Fast Path Framework | Omprakash Nayak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body class="project-doc">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html">ON</a>
+      <nav class="site-nav">
+        <a href="../index.html#experience">← Aryaka work</a>
+        <a class="nav-cta" href="../Omprakash-Nayak-Resume.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="wrap">
+      <p class="kicker">Aryaka · Datapath / AFP</p>
+      <h1 class="project-title">Fast Path Framework</h1>
+      <p class="meta-line">Software Engineer · C/C++ · Multi-threaded packet I/O · IPsec · Load balancing</p>
+
+      <section class="project-section">
+        <h2>Problem</h2>
+        <p>VPN and edge packet forwarding needed higher throughput with lower per-packet overhead. A classic copy-heavy path and static RX/TX binding limited scale across multi-site deployments.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>How it works</h2>
+        <ul class="plain-list">
+          <li>A dedicated fast-path engine processes packets with reduced copying between stages.</li>
+          <li>Multi-threaded workers handle receive and transmit with dynamic RX/TX interface management as topology changes.</li>
+          <li>IPsec tunnels are integrated in the path so encrypted traffic stays on the accelerated pipeline.</li>
+          <li>Load-balancing spreads flows across available paths/workers to improve utilization and reliability.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>What I built / owned</h2>
+        <ul class="plain-list">
+          <li>Engineered the multi-threaded, reduced-copy packet processing framework.</li>
+          <li>Implemented dynamic RX/TX interface management for changing edge/POP topologies.</li>
+          <li>Integrated IPsec and load-balancing behavior into the fast path.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <p>Improved system reliability and reduced latency, with throughput gains of up to ~30% across multi-site deployments.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>Tech</h2>
+        <p class="tech-line">C/C++ · AF_PACKET / packet I/O · IPsec · Multi-threading · Linux networking</p>
+      </section>
+
+      <div class="btn-row">
+        <a class="btn btn-dark" href="../index.html#experience">Back to experience</a>
+        <a class="btn btn-line" href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

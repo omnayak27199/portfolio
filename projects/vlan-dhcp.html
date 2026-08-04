@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="VLAN-Specific DHCP — Omprakash Nayak at Aryaka Networks" />
+  <title>VLAN-Specific DHCP | Omprakash Nayak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body class="project-doc">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html">ON</a>
+      <nav class="site-nav">
+        <a href="../index.html#experience">← Aryaka work</a>
+        <a class="nav-cta" href="../Omprakash-Nayak-Resume.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="wrap">
+      <p class="kicker">Aryaka · ANAP edge services</p>
+      <h1 class="project-title">VLAN-Specific DHCP</h1>
+      <p class="meta-line">Software Engineer · C/C++ · DHCP server/relay · VLAN · Multi-tenant IP management</p>
+
+      <section class="project-section">
+        <h2>Problem</h2>
+        <p>Multi-tenant and multi-VLAN sites need isolated DHCP behavior. A single shared DHCP server list is unsafe and hard to scale when each VLAN has different address pools and relay targets.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>How it works</h2>
+        <ul class="plain-list">
+          <li>VLANs are modeled as separate Layer-2 domains on LAN/WAN-facing links.</li>
+          <li>DHCP server and relay configuration is generated per VLAN, including subnet scopes and server identifiers.</li>
+          <li>Each VLAN can keep its own DHCP server list so clients in one tenant/segment do not leak into another.</li>
+          <li>Relay and server processes are driven from platform config so changes apply without ad-hoc manual editing on devices.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>What I built / owned</h2>
+        <ul class="plain-list">
+          <li>Designed and deployed VLAN-level DHCP server and relay configuration generation.</li>
+          <li>Enabled isolated DHCP server lists per VLAN for multi-tenant environments.</li>
+          <li>Improved IP management scalability and segmentation between VLANs/zones.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <p>Cleaner IP assignment and stronger isolation in multi-tenant networks, with less manual DHCP configuration drift.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>Tech</h2>
+        <p class="tech-line">C/C++ · DHCP / dhcpd · VLAN · Linux networking · Config generation</p>
+      </section>
+
+      <div class="btn-row">
+        <a class="btn btn-dark" href="../index.html#experience">Back to experience</a>
+        <a class="btn btn-line" href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

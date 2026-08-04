@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="SASE Policy Actions — Omprakash Nayak at Aryaka Networks" />
+  <title>SASE Policy Actions | Omprakash Nayak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body class="project-doc">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html">ON</a>
+      <nav class="site-nav">
+        <a href="../index.html#experience">← Aryaka work</a>
+        <a class="nav-cta" href="../Omprakash-Nayak-Resume.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="wrap">
+      <p class="kicker">Aryaka · SASE / security engines</p>
+      <h1 class="project-title">SASE Policy Actions</h1>
+      <p class="meta-line">Software Engineer · C/C++ · NGFW · SWG · DNS · URL filtering · Reputation</p>
+
+      <section class="project-section">
+        <h2>Problem</h2>
+        <p>SASE traffic must be enforced consistently at packet/session layer across multiple engines (firewall, secure web gateway, DNS, URL, reputation). Operators need rich actions — not only allow/deny — including monitor and content controls.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>How it works</h2>
+        <ul class="plain-list">
+          <li>Policy objects map traffic selectors (including geo, users, apps, URLs, domains) to an action.</li>
+          <li>Actions are applied across NGFW, SWG, DNS, URL filtering, and IP/domain reputation engines.</li>
+          <li>Supported outcomes include permit, deny/drop/reject/refuse styles of block, and monitor/log-oriented paths; content paths can redact or mask sensitive data where required.</li>
+          <li>The zone/security engine evaluates flows and records policy outcomes for visibility and compliance.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>What I built / owned</h2>
+        <ul class="plain-list">
+          <li>Implemented policy action handling in C/C++ across NGFW, SWG, DNS, URL filtering, and reputation paths.</li>
+          <li>Supported actions including Permit, Deny, Drop, Reject, Monitor, Redact, Mask, and Refuse.</li>
+          <li>Ensured secure, compliant data flow decisions at the packet/session layer.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <p>Uniform, auditable enforcement across SASE engines — stronger security posture with flexible operational actions for different risk levels.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>Tech</h2>
+        <p class="tech-line">C/C++ · Policy engine · NGFW / SWG · DNS & URL filtering · Flow/session processing</p>
+      </section>
+
+      <div class="btn-row">
+        <a class="btn btn-dark" href="../index.html#experience">Back to experience</a>
+        <a class="btn btn-line" href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

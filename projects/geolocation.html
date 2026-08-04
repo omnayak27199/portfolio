@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Geolocation Intelligence — Omprakash Nayak at Aryaka Networks" />
+  <title>Geolocation Intelligence | Omprakash Nayak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
+</head>
+<body class="project-doc">
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="../index.html">ON</a>
+      <nav class="site-nav">
+        <a href="../index.html#experience">← Aryaka work</a>
+        <a class="nav-cta" href="../Omprakash-Nayak-Resume.pdf" download>Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="wrap">
+      <p class="kicker">Aryaka · SD-WAN / SASE</p>
+      <h1 class="project-title">Geolocation Intelligence</h1>
+      <p class="meta-line">Software Engineer · C/C++ · MaxMind GeoIP · Policy & logging enrichment</p>
+
+      <section class="project-section">
+        <h2>Problem</h2>
+        <p>Security and statistics pipelines needed geographic context for traffic (country/continent) so policies and DLP/threat systems could act on where flows originate or terminate — not just IP addresses.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>How it works</h2>
+        <ul class="plain-list">
+          <li>IP addresses from live flows are looked up against a MaxMind GeoIP database loaded into memory.</li>
+          <li>Lookups return structured location metadata such as country and continent codes (and optionally richer city/subdivision data when enabled).</li>
+          <li>Matching is direction-aware: policies can evaluate source-side or destination-side geography independently for ingress vs egress traffic.</li>
+          <li>Matched geo attributes enrich network statistics and security logs, and feed geo-filtering rules used by threat detection and data-loss protection.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>What I built / owned</h2>
+        <ul class="plain-list">
+          <li>Implemented direction-aware geolocation enrichment for egress/ingress traffic flows.</li>
+          <li>Integrated MaxMind-backed geo lookup into the policy/asset matching path so rules can filter by country or continent.</li>
+          <li>Enabled geo metadata on statistics and security logs for better operational visibility and incident analysis.</li>
+        </ul>
+      </section>
+
+      <section class="project-section">
+        <h2>Impact</h2>
+        <p>Operators can apply geo-based controls and investigate incidents with clear geographic context on both sides of a flow, improving threat detection and DLP effectiveness.</p>
+      </section>
+
+      <section class="project-section">
+        <h2>Tech</h2>
+        <p class="tech-line">C/C++ · MaxMind GeoIP / MMDB · Policy matching · Flow logging · Linux networking</p>
+      </section>
+
+      <div class="btn-row">
+        <a class="btn btn-dark" href="../index.html#experience">Back to experience</a>
+        <a class="btn btn-line" href="../index.html#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
