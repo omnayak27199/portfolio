@@ -1,73 +1,46 @@
 # Omprakash Nayak — Portfolio
 
-Personal portfolio site for [Omprakash Nayak](https://github.com/omnayak27199), Software Engineer at Aryaka Networks.
+Personal portfolio site for [Omprakash Nayak](https://github.com/omnayak27199).
 
-**Live (after Pages is enabled):** `https://omnayak27199.github.io/portfolio/`  
-(or your custom domain once configured)
+**Live:** [www.omprakashnayak.online](https://www.omprakashnayak.online)  
+**GitHub Pages:** [omnayak27199.github.io/portfolio](https://omnayak27199.github.io/portfolio/)
 
 ## Stack
 
 - Static `index.html` + `styles.css` + `script.js`
-- No build step — ready for GitHub Pages
+- Deployed with GitHub Pages (`CNAME` → `www.omprakashnayak.online`)
 
-## Deploy to GitHub Pages
+## Custom domain DNS
 
-1. Create a new GitHub repository (e.g. `portfolio` or `omnayak27199.github.io` for a user site at the root URL).
-2. Push this project:
+Domain: **omprakashnayak.online**
 
-```bash
-git init
-git add .
-git commit -m "feat: add professional portfolio site"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git push -u origin main
-```
+In your domain registrar DNS panel, add:
 
-3. On GitHub: **Settings → Pages → Build and deployment**
-   - Source: **Deploy from a branch**
-   - Branch: `main` / folder: `/ (root)`
-4. Wait a minute, then open the Pages URL.
-
-### User site (optional)
-
-If the repo is named `YOUR_USERNAME.github.io`, the site is served at `https://YOUR_USERNAME.github.io/`.
-
-## Custom domain
-
-1. Buy a domain (Namecheap, Google Domains / Squarespace, Cloudflare, etc.).
-2. In the repo root, add a `CNAME` file containing only your domain:
-
-```text
-www.yourdomain.com
-```
-
-3. In your DNS provider, add records pointing to GitHub Pages:
-
-| Type | Host | Value |
-|------|------|--------|
+| Type | Host / Name | Value |
+|------|-------------|--------|
 | `A` | `@` | `185.199.108.153` |
 | `A` | `@` | `185.199.109.153` |
 | `A` | `@` | `185.199.110.153` |
 | `A` | `@` | `185.199.111.153` |
-| `CNAME` | `www` | `YOUR_USERNAME.github.io` |
+| `AAAA` | `@` | `2606:50c0:8000::153` |
+| `AAAA` | `@` | `2606:50c0:8001::153` |
+| `AAAA` | `@` | `2606:50c0:8002::153` |
+| `AAAA` | `@` | `2606:50c0:8003::153` |
+| `CNAME` | `www` | `omnayak27199.github.io` |
 
-4. GitHub → **Settings → Pages → Custom domain** → enter the domain → enable **Enforce HTTPS** after DNS propagates.
+Notes:
 
-Docs: [Configuring a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)
+- Host `@` means the apex domain (`omprakashnayak.online`).
+- Host `www` is for `www.omprakashnayak.online`.
+- DNS can take a few minutes to 48 hours to propagate.
+- After GitHub verifies the domain, turn on **Enforce HTTPS** in **Settings → Pages**.
 
-## Update Naukri link
-
-In `index.html`, find the Naukri contact row and replace the `href` with your public Naukri profile URL.
+Docs: [Configuring a custom domain for GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)
 
 ## Local preview
 
 ```bash
-# Python
 python3 -m http.server 8080
-
-# or Node
-npx serve .
 ```
 
 Open `http://localhost:8080`.
