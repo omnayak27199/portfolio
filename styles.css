@@ -232,6 +232,11 @@ strong {
   gap: 0.65rem;
 }
 
+.btn-row-tight {
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -634,6 +639,116 @@ strong {
   line-height: 1.4;
 }
 
+/* Goals */
+.goal-list {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.goal-list li {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.goal-list li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.goal-list strong {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.goal-list span {
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+/* Pktana terminal demo */
+.demo-label {
+  margin: 1.75rem 0 0.7rem;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.terminal {
+  margin: 0;
+  padding: 1rem;
+  background: #07141c;
+  border: 1px solid rgba(232, 242, 245, 0.14);
+  color: #b7ecdf;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: pre;
+}
+
+.terminal code {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Open source repos */
+.repo-grid {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.repo {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+  text-decoration: none;
+  color: inherit;
+}
+
+.repo:hover {
+  border-color: var(--teal);
+}
+
+.repo-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.repo-top strong {
+  font-family: var(--display);
+  font-size: 1rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.stars {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.repo p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
 /* Tablet */
 @media (min-width: 640px) {
   :root {
@@ -680,6 +795,19 @@ strong {
     grid-template-columns: 1fr 1fr;
   }
 
+  .repo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .goal-list {
+    grid-template-columns: 1fr;
+  }
+
+  .terminal {
+    font-size: 0.85rem;
+    padding: 1.15rem 1.25rem;
+  }
+
   .footer-row {
     display: flex;
     justify-content: space-between;
@@ -702,7 +830,7 @@ strong {
     position: static;
     flex-direction: row;
     align-items: center;
-    gap: 1.15rem;
+    gap: 0.85rem;
     padding: 0;
     border: none;
     background: transparent;
@@ -711,12 +839,12 @@ strong {
   .site-nav a {
     padding: 0;
     border: none;
-    font-size: 0.92rem;
+    font-size: 0.88rem;
   }
 
   .nav-cta {
     margin-top: 0;
-    padding: 0.45rem 0.85rem !important;
+    padding: 0.4rem 0.75rem !important;
   }
 
   .hero-title {
@@ -725,6 +853,10 @@ strong {
 
   .skill-grid {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .repo-grid {
+    grid-template-columns: 1fr 1fr 1fr;
   }
 }
 
