@@ -2,16 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Omprakash Nayak — Software Engineer specializing in C/C++, SD-WAN, and networking systems at Aryaka Networks." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Omprakash Nayak — Software Engineer at Aryaka Networks. Founder of Pktana, a Linux packet analyzer. C/C++, SD-WAN, networking." />
   <meta name="author" content="Omprakash Nayak" />
   <meta property="og:title" content="Omprakash Nayak | Software Engineer" />
-  <meta property="og:description" content="C/C++ · SD-WAN · Networking · SASE — building scalable multi-site network systems." />
+  <meta property="og:description" content="C/C++ · SD-WAN · Networking · Founder of Pktana (pktana.online)" />
   <meta property="og:type" content="website" />
   <title>Omprakash Nayak | Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1c24'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui' font-size='14' font-weight='700' fill='%233db8a8'%3EON%3C/text%3E%3C/svg%3E" />
 </head>
@@ -26,6 +26,7 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="#about">About</a>
+        <a href="#pktana">Pktana</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#work">Projects</a>
@@ -37,155 +38,174 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-name">
-      <div class="hero-atmosphere" aria-hidden="true">
-        <svg class="hero-mesh" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#2a6f97" stop-opacity="0.45" />
-              <stop offset="100%" stop-color="#0a7a6e" stop-opacity="0.2" />
-            </linearGradient>
-            <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#3db8a8" stop-opacity="0.9" />
-              <stop offset="100%" stop-color="#3db8a8" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-          <g class="mesh-lines" stroke="url(#lineGrad)" stroke-width="1.2" fill="none">
-            <path d="M80 620 L280 420 L520 480 L760 220 L980 340 L1120 180" />
-            <path d="M40 280 L220 360 L400 200 L640 300 L880 160 L1100 280" />
-            <path d="M160 720 L340 540 L580 600 L820 380 L1040 460" />
-            <path d="M280 420 L400 200" />
-            <path d="M520 480 L640 300" />
-            <path d="M760 220 L880 160" />
-            <path d="M340 540 L400 200" />
-            <path d="M580 600 L640 300" />
-            <path d="M820 380 L880 160" />
-            <path d="M520 480 L340 540" />
-            <path d="M760 220 L580 600" />
-          </g>
-          <g class="mesh-nodes" fill="#0f1c24">
-            <circle cx="280" cy="420" r="6" /><circle cx="280" cy="420" r="14" fill="url(#nodeGlow)" />
-            <circle cx="520" cy="480" r="6" /><circle cx="520" cy="480" r="14" fill="url(#nodeGlow)" />
-            <circle cx="760" cy="220" r="7" /><circle cx="760" cy="220" r="18" fill="url(#nodeGlow)" />
-            <circle cx="400" cy="200" r="5" /><circle cx="400" cy="200" r="12" fill="url(#nodeGlow)" />
-            <circle cx="640" cy="300" r="5" /><circle cx="640" cy="300" r="12" fill="url(#nodeGlow)" />
-            <circle cx="880" cy="160" r="5" /><circle cx="880" cy="160" r="12" fill="url(#nodeGlow)" />
-            <circle cx="340" cy="540" r="5" /><circle cx="980" cy="340" r="5" />
-            <circle cx="580" cy="600" r="5" /><circle cx="820" cy="380" r="5" />
-          </g>
-        </svg>
-        <div class="hero-grain"></div>
-      </div>
-
+      <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="hero-role reveal">Software Engineer · Aryaka Networks</p>
-        <h1 id="hero-name" class="hero-name reveal">Omprakash<br />Nayak</h1>
-        <p class="hero-lede reveal">
-          Building high-throughput SD-WAN and SASE systems in C/C++ —
-          from packet fast paths to policy enforcement across multi-site networks.
+        <p class="hero-role">Software Engineer · Aryaka Networks</p>
+        <h1 id="hero-name" class="hero-name">Omprakash Nayak</h1>
+        <p class="hero-lede">
+          Building SD-WAN and SASE systems in C/C++, and shipping
+          <a href="https://pktana.online" target="_blank" rel="noopener noreferrer">Pktana</a> —
+          a high-performance Linux packet analyzer.
         </p>
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="#experience">View experience</a>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Contact me</a>
+          <a class="btn btn-ghost" href="https://pktana.online" target="_blank" rel="noopener noreferrer">Visit Pktana</a>
         </div>
+        <ul class="social-row" aria-label="Profiles">
+          <li><a href="mailto:omnayak27199@gmail.com">Email</a></li>
+          <li><a href="tel:+918966902655">Phone</a></li>
+          <li><a href="https://www.linkedin.com/in/omprakash-nayak-36a204212" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/omnayak27199" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.naukri.com/mnjuser/profile" target="_blank" rel="noopener noreferrer" id="naukri-top">Naukri</a></li>
+          <li><a href="https://pktana.online" target="_blank" rel="noopener noreferrer">Pktana</a></li>
+        </ul>
       </div>
     </section>
 
     <section class="section about" id="about">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">About</p>
           <h2>Engineering reliable networks at scale</h2>
         </div>
         <div class="about-grid">
-          <p class="about-text reveal">
+          <p class="about-text">
             Results-driven Software Engineer with 2+ years of experience specializing in
-            <strong>C/C++ development</strong>, <strong>SD-WAN</strong>, and networking solutions.
+            <strong>C/C++</strong>, <strong>SD-WAN</strong>, and networking solutions.
             Expertise in IPsec, DHCP, TCP/IP, multi-threaded applications, and virtualization.
             Strong background in debugging, performance optimization, and delivering scalable
             networking systems across multi-site deployments.
           </p>
-          <dl class="about-meta reveal">
+          <dl class="about-meta">
             <div>
               <dt>Location</dt>
               <dd>Bangalore, India</dd>
             </div>
             <div>
+              <dt>Current role</dt>
+              <dd>Software Engineer, Aryaka</dd>
+            </div>
+            <div>
+              <dt>Startup</dt>
+              <dd><a href="https://pktana.online" target="_blank" rel="noopener noreferrer">Pktana</a></dd>
+            </div>
+            <div>
               <dt>Focus</dt>
-              <dd>SD-WAN · SASE · Packet Systems</dd>
-            </div>
-            <div>
-              <dt>Company</dt>
-              <dd>Aryaka Networks</dd>
-            </div>
-            <div>
-              <dt>Since</dt>
-              <dd>July 2023</dd>
+              <dd>SD-WAN · SASE · Packet systems</dd>
             </div>
           </dl>
         </div>
       </div>
     </section>
 
+    <section class="section pktana" id="pktana">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow">Startup · Founder</p>
+          <h2>Pktana</h2>
+          <p class="section-sub">
+            High-performance Linux packet analyzer — DPI, DLP, IDPS, JA3, GeoIP, TUI &amp; web UI in one static Rust binary.
+          </p>
+        </div>
+
+        <div class="pktana-panel">
+          <div class="pktana-copy">
+            <p>
+              <strong>Pktana</strong> is my startup product: a modern alternative to fragmented
+              Linux packet tooling. It decodes Ethernet through TLS/gRPC in a single pass, with
+              live capture, Suricata-style IDPS, Sophos-style DLP, risk scoring, and a Wireshark-style TUI.
+            </p>
+            <ul class="pktana-points">
+              <li>40+ protocols decoded · L2–L7 DPI</li>
+              <li>Inline DLP + IDPS engines</li>
+              <li>JA3 fingerprinting · GeoIP · tunnel re-inspection</li>
+              <li>Single static Rust binary · zero external deps</li>
+            </ul>
+            <div class="pktana-actions">
+              <a class="btn btn-primary" href="https://pktana.online" target="_blank" rel="noopener noreferrer">pktana.online</a>
+              <a class="btn btn-ghost-dark" href="https://github.com/omnayak27199/pktana" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+              <a class="btn btn-ghost-dark" href="https://crates.io/crates/pktana-cli" target="_blank" rel="noopener noreferrer">crates.io</a>
+            </div>
+          </div>
+          <aside class="pktana-meta" aria-label="Pktana details">
+            <div>
+              <span class="meta-label">Website</span>
+              <a href="https://pktana.online" target="_blank" rel="noopener noreferrer">pktana.online</a>
+            </div>
+            <div>
+              <span class="meta-label">Role</span>
+              <span>Founder &amp; Builder</span>
+            </div>
+            <div>
+              <span class="meta-label">Stack</span>
+              <span>Rust · Linux · DPI</span>
+            </div>
+            <div>
+              <span class="meta-label">Latest</span>
+              <span>v0.6.0</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <section class="section experience" id="experience">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">Work Experience</p>
           <h2>Aryaka Networks India Pvt. Ltd.</h2>
           <p class="section-sub">Software Engineer · Bangalore · July 2023 – Present</p>
         </div>
 
         <ol class="exp-list">
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>Geolocation Intelligence</h3>
             <p>
-              Built a direction-aware IP geolocation system with MaxMind GeoIP, enriching
-              egress/ingress flows with country and continent metadata for threat detection,
-              DLP, and geo-filtering across security and statistics pipelines.
+              Direction-aware IP geolocation with MaxMind GeoIP — enriching egress/ingress flows
+              with country and continent metadata for threat detection, DLP, and geo-filtering.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>Logical WAN Interface Assignment</h3>
             <p>
-              Designed a C/C++ logical WAN layer with NIC management — dynamic logical-to-physical
-              mapping, tertiary/quaternary WAN connectivity, automated IPsec failover, iptables
-              and bootstrap handling, dynamic port change, and multi-ISP resilience.
+              C/C++ logical WAN layer with NIC management, dynamic logical-to-physical mapping,
+              tertiary/quaternary WAN, automated IPsec failover, iptables/bootstrap handling,
+              and multi-ISP resilience.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>Fast Path Framework</h3>
             <p>
-              Engineered a multi-threaded, reduced-copy packet processing engine with dynamic
-              RX/TX management, IPsec integration, and load balancing — improving reliability
-              and boosting throughput by up to <strong>30%</strong> across multi-site deployments.
+              Multi-threaded, reduced-copy packet engine with dynamic RX/TX, IPsec, and load
+              balancing — up to <strong>30%</strong> higher throughput across multi-site deployments.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>VLAN-Specific DHCP</h3>
             <p>
-              Designed VLAN-level DHCP server and relay configurations with isolated server lists
-              per VLAN — stronger IP management, scalability, and security in multi-tenant environments.
+              VLAN-level DHCP server and relay with isolated server lists per VLAN for stronger
+              IP management and multi-tenant security.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>SASE Policy Actions</h3>
             <p>
-              Implemented packet/session policy actions in C/C++ across NGFW, SWG, DNS, URL filtering,
-              and IP/domain reputation — Permit, Deny, Drop, Reject, Monitor, Redact, Mask, and Refuse.
+              Packet/session policy actions in C/C++ across NGFW, SWG, DNS, URL filtering, and
+              reputation — Permit, Deny, Drop, Reject, Monitor, Redact, Mask, Refuse.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>ADN Optimization</h3>
             <p>
-              Developed and optimized DNS routing, HTTP acceleration, and TCP/IP stack components
-              to improve global application performance and reduce end-user latency.
+              DNS routing, HTTP acceleration, and TCP/IP stack work to improve global application
+              performance and reduce end-user latency.
             </p>
           </li>
-          <li class="exp-item reveal">
+          <li class="exp-item">
             <h3>LAN Side Interface Mapping</h3>
             <p>
-              Deployed LAN-side interface control for Ethernet assignment across LAN, DMZ, and VPN
-              zones — secure segmentation and scalable multi-zone topologies, cutting configuration
-              time by <strong>40%</strong> via automated zone assignment.
+              LAN/DMZ/VPN zone interface control with automated assignment —
+              <strong>40%</strong> less configuration time for multi-zone topologies.
             </p>
           </li>
         </ol>
@@ -194,43 +214,26 @@
 
     <section class="section skills" id="skills">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">Technical Skills</p>
           <h2>Languages, protocols &amp; tools</h2>
         </div>
         <div class="skills-grid">
-          <div class="skill-block reveal">
+          <div class="skill-block">
             <h3>Languages</h3>
-            <ul>
-              <li>C++</li>
-              <li>C</li>
-              <li>Python</li>
-            </ul>
+            <p>C++ · C · Python · Rust</p>
           </div>
-          <div class="skill-block reveal">
+          <div class="skill-block">
             <h3>Networking</h3>
-            <ul>
-              <li>DHCP · TCP/IP · IPsec · VPN</li>
-              <li>VLAN · DNS · Routing · Switching</li>
-              <li>Packet Forwarding · Netlink</li>
-              <li>Juniper &amp; Cisco switches</li>
-            </ul>
+            <p>DHCP · TCP/IP · IPsec · VPN · VLAN · DNS · Routing · Switching · Packet forwarding · Netlink · Juniper &amp; Cisco</p>
           </div>
-          <div class="skill-block reveal">
+          <div class="skill-block">
             <h3>Development</h3>
-            <ul>
-              <li>GDB · Git · SVN · Bitbucket</li>
-              <li>Jenkins · SonarQube · Makefile</li>
-              <li>Wireshark · VS Code</li>
-              <li>AI Code Agents</li>
-            </ul>
+            <p>GDB · Git · SVN · Bitbucket · Jenkins · SonarQube · Makefile · Wireshark · VS Code</p>
           </div>
-          <div class="skill-block reveal">
-            <h3>Virtualization &amp; OS</h3>
-            <ul>
-              <li>Linux — RHEL 7 / RHEL 9 · CentOS</li>
-              <li>KVM · QEMU</li>
-            </ul>
+          <div class="skill-block">
+            <h3>OS &amp; Virtualization</h3>
+            <p>Linux (RHEL 7/9, CentOS) · KVM · QEMU</p>
           </div>
         </div>
       </div>
@@ -238,43 +241,39 @@
 
     <section class="section work" id="work">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">Projects &amp; Publications</p>
           <h2>Research and applied systems</h2>
         </div>
 
-        <div class="work-group reveal">
-          <h3 class="work-label">M.Tech Projects</h3>
+        <div class="work-group">
+          <h3 class="work-label">M.Tech projects</h3>
           <ul class="work-list">
-            <li>
-              <strong>B-WBCIS</strong> — Blockchain-based Weather Crop Insurance with automated payouts.
-            </li>
-            <li>
-              <strong>BET-I&amp;D</strong> — Blockchain energy trading via an auction model (papers under review).
-            </li>
+            <li><strong>B-WBCIS</strong> — Blockchain-based Weather Crop Insurance with automated payouts.</li>
+            <li><strong>BET-I&amp;D</strong> — Blockchain energy trading via auction model (papers under review).</li>
           </ul>
         </div>
 
         <div class="pub-list">
-          <article class="pub-item reveal">
+          <article class="pub-item">
             <p class="pub-venue">IOP · 2022</p>
-            <h3>Hyperspectral Image Classification using Hybrid Deep Convolutional Neural Network</h3>
-            <a href="https://doi.org/10.1088/1742-6596/2273/1/012028" target="_blank" rel="noopener noreferrer">Read paper</a>
+            <h3>Hyperspectral Image Classification using Hybrid Deep CNN</h3>
+            <a class="pub-link" href="https://doi.org/10.1088/1742-6596/2273/1/012028" target="_blank" rel="noopener noreferrer">Paper</a>
           </article>
-          <article class="pub-item reveal">
+          <article class="pub-item">
             <p class="pub-venue">IOP · 2022</p>
             <h3>A Survey on IBM Watson and Its Services</h3>
-            <a href="https://doi.org/10.1088/1742-6596/2273/1/012022" target="_blank" rel="noopener noreferrer">Read paper</a>
+            <a class="pub-link" href="https://doi.org/10.1088/1742-6596/2273/1/012022" target="_blank" rel="noopener noreferrer">Paper</a>
           </article>
-          <article class="pub-item reveal">
+          <article class="pub-item">
             <p class="pub-venue">IEEE · 2022</p>
-            <h3>Fog Enabled Cyber-Physical Attack Detection using Ensemble Machine Learning</h3>
-            <a href="https://doi.org/10.1109/stpes54845.2022.10006594" target="_blank" rel="noopener noreferrer">Read paper</a>
+            <h3>Fog Enabled Cyber-Physical Attack Detection using Ensemble ML</h3>
+            <a class="pub-link" href="https://doi.org/10.1109/stpes54845.2022.10006594" target="_blank" rel="noopener noreferrer">Paper</a>
           </article>
-          <article class="pub-item reveal">
-            <p class="pub-venue">IGI Global · 2023</p>
-            <h3>Heart Disease Prediction Framework Using Soft Voting-Based Ensemble Learning</h3>
-            <a href="https://doi.org/10.4018/978-1-6684-5264-6.ch007" target="_blank" rel="noopener noreferrer">Read chapter</a>
+          <article class="pub-item">
+            <p class="pub-venue">IGI · 2023</p>
+            <h3>Heart Disease Prediction with Soft Voting Ensemble Learning</h3>
+            <a class="pub-link" href="https://doi.org/10.4018/978-1-6684-5264-6.ch007" target="_blank" rel="noopener noreferrer">Chapter</a>
           </article>
         </div>
       </div>
@@ -282,12 +281,12 @@
 
     <section class="section education" id="education">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">Education</p>
           <h2>Academic foundation</h2>
         </div>
         <div class="edu-list">
-          <article class="edu-item reveal">
+          <article class="edu-item">
             <p class="edu-year">2023</p>
             <div>
               <h3>M.Tech in Information Technology</h3>
@@ -295,7 +294,7 @@
               <p class="edu-meta">CGPA 9.15 / 10.0 · Raipur, India</p>
             </div>
           </article>
-          <article class="edu-item reveal">
+          <article class="edu-item">
             <p class="edu-year">2021</p>
             <div>
               <h3>B.Tech in Information Technology</h3>
@@ -309,12 +308,14 @@
 
     <section class="section contact" id="contact">
       <div class="section-inner">
-        <div class="section-head reveal">
+        <div class="section-head">
           <p class="eyebrow">Contact</p>
-          <h2>Let’s build something resilient</h2>
-          <p class="section-sub">Open to conversations about networking systems, SD-WAN, and backend engineering roles.</p>
+          <h2>Let’s connect</h2>
+          <p class="section-sub">
+            Open to conversations about networking systems, SD-WAN, Pktana, and engineering roles.
+          </p>
         </div>
-        <div class="contact-grid reveal">
+        <div class="contact-grid">
           <a class="contact-link" href="mailto:omnayak27199@gmail.com">
             <span class="contact-kind">Email</span>
             <span class="contact-value">omnayak27199@gmail.com</span>
@@ -331,9 +332,13 @@
             <span class="contact-kind">GitHub</span>
             <span class="contact-value">@omnayak27199</span>
           </a>
-          <a class="contact-link" href="https://www.naukri.com/" target="_blank" rel="noopener noreferrer" id="naukri-link" title="Replace this href with your public Naukri profile URL">
+          <a class="contact-link" href="https://www.naukri.com/mnjuser/profile" target="_blank" rel="noopener noreferrer" id="naukri-link">
             <span class="contact-kind">Naukri</span>
-            <span class="contact-value">Add your public profile URL in index.html</span>
+            <span class="contact-value">View Naukri profile</span>
+          </a>
+          <a class="contact-link" href="https://pktana.online" target="_blank" rel="noopener noreferrer">
+            <span class="contact-kind">Startup</span>
+            <span class="contact-value">pktana.online</span>
           </a>
         </div>
       </div>
@@ -343,7 +348,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <p>© <span id="year"></span> Omprakash Nayak</p>
-      <p class="footer-note">Software Engineer · C/C++ · SD-WAN · Networking</p>
+      <p class="footer-note">Aryaka · Pktana · C/C++ · SD-WAN</p>
     </div>
   </footer>
 
